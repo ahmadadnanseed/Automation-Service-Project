@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* ============================================================
+   RTL / Arabic language support
+   ============================================================ */
+html[dir="rtl"] body {
+  font-family: "Segoe UI", Tahoma, Geneva, Arial, sans-serif;
+}
+
+html[dir="rtl"] {
+  text-align: right;
+}
+
+html[dir="rtl"] input,
+html[dir="rtl"] select,
+html[dir="rtl"] textarea {
+  text-align: right;
+}
+
+html[dir="ltr"] body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
